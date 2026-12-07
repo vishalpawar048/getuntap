@@ -73,6 +73,51 @@ export function PostBody({ blocks }: { blocks: PostBlock[] }) {
                 ))}
               </ol>
             );
+            case "table":
+  return (
+    <div
+      key={i}
+      className="my-8 overflow-x-auto rounded-2xl border border-[var(--border)]"
+    >
+      <table className="w-full min-w-[760px] border-collapse text-left text-sm">
+        <thead className="bg-[var(--card)]">
+          <tr>
+            {block.headers.map((header, j) => (
+              <th
+                key={j}
+                scope="col"
+                className="border-b border-[var(--border)] px-5 py-4 font-semibold text-[var(--foreground)]"
+              >
+                {header || <span className="sr-only">Feature</span>}
+              </th>
+            ))}
+          </tr>
+        </thead>
+
+        <tbody className="divide-y divide-[var(--border)]">
+          {block.rows.map((row, j) => (
+            <tr
+              key={j}
+              className="transition-colors hover:bg-[var(--card)]/60"
+            >
+              {row.map((cell, k) => (
+                <td
+                  key={k}
+                  className={`px-5 py-4 align-top leading-relaxed ${
+                    k === 0
+                      ? "font-semibold text-[var(--foreground)]"
+                      : "text-[var(--foreground)]/75"
+                  }`}
+                >
+                  {cell}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
           case "quote":
             return (
               <blockquote
