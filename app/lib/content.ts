@@ -23,6 +23,346 @@ export type PostBlock =
   | { kind: "table"; headers: string[]; rows: string[][] };
 
 export const blogPosts: Post[] = [
+ {
+  slug: "limit-app-opens-on-android",
+  title: "How to Limit How Many Times You Open an App on Android",
+  description: "Set a daily app open limit with Untap for Android. Learn how the reset time works and when to add a limit for each visit.",
+  publishedAt: "2026-12-10",
+  author: "Untap Team",
+  readMinutes: 4,
+  tags: ["app open limits", "Android", "app blocker", "screen time control"],
+  body: [
+    {
+      kind: "p",
+      text: `You open Instagram to reply to a message. Later, you check it again. By the afternoon, you’ve been back a few more times. Each visit can be short, which is exactly why a timer for one visit might miss the part you want to change.`
+    },
+    {
+      kind: "p",
+      text: `If you want to limit app opens on Android, Untap lets you set a <strong>daily open limit</strong> for the app you keep checking. For example, you can give Instagram four opens a day and choose when the count resets.`
+    },
+    {
+      kind: "h2",
+      text: "Choose one app and set a daily open limit",
+      id: "choose-one-app-and-set-a-daily-open-limit"
+    },
+    {
+      kind: "p",
+      text: `Add the app you want to control in Untap. For an individual app, you can choose <strong>one to six opens per day</strong>, or leave the count uncapped. You can also set the time of day when the count resets.`
+    },
+    {
+      kind: "p",
+      text: `To set up the four-open Instagram example, follow these steps.`
+    },
+    {
+      kind: "ol",
+      items: [
+        "Add Instagram as a controlled app in Untap.",
+        "Set its daily limit to four opens.",
+        "Choose the time of day you want the count to reset.",
+        "Choose <strong>Moderate</strong> mode for this setup. It enforces the daily open limit and lets you adjust the settings later."
+      ]
+    },
+    {
+      kind: "p",
+      text: `While the rule is active, Instagram stays closed after the fourth open until the count resets. If you still use the app for messages, think about how many times you want to be able to go back during the day.`
+    },
+    {
+      kind: "h2",
+      text: "Decide whether you want fewer opens or shorter visits",
+      id: "decide-whether-you-want-fewer-opens-or-shorter-visits"
+    },
+    {
+      kind: "p",
+      text: `Think about the last time you used the app. Did you keep coming back for a quick look, or did one visit run longer than you wanted? Untap gives you a setting for each of those situations.`
+    },
+    {
+      kind: "table",
+      headers: [
+        "What you want to control",
+        "Untap setting",
+        "What it does"
+      ],
+      rows: [
+        [
+          "How often you go back to an app",
+          "Daily limit",
+          "Caps how many times the app can open before the reset."
+        ],
+        [
+          "How long you spend in the app once it’s open",
+          "Session time",
+          "Sets the length of each visit. The block screen returns when that time is up."
+        ],
+        [
+          "How soon the app opens after you tap it",
+          "Wait time",
+          "Keeps the block screen up for the delay you choose before the app can open."
+        ]
+      ]
+    },
+    {
+      kind: "p",
+      text: `Take YouTube as an example. If you open it to watch a video and want the visit to end after 15 minutes, use <strong>Session time</strong>. If you keep opening it throughout the day, use the daily open limit. If both patterns sound familiar, you can set both controls for the same app.`
+    },
+    {
+      kind: "p",
+      text: `Untap’s <a href="https://www.getuntap.com/features/screen-time-control" style="text-decoration: underline;">screen time controls</a> let you apply these settings to apps you choose. Instagram can have one rule and YouTube can have another.`
+    },
+    {
+      kind: "h2",
+      text: "A setup for Instagram that covers both",
+      id: "a-setup-for-instagram-that-covers-both"
+    },
+    {
+      kind: "p",
+      text: `Try this <strong>Moderate</strong> mode setup for Instagram. Give yourself four opens per day, set each session to 10 minutes, and add a 15-second wait before the app opens.`
+    },
+    {
+      kind: "p",
+      text: `The wait applies before you enter. The 10-minute session controls how long you can stay once you’re in. The four-open limit controls how many visits you can make before the count resets.`
+    },
+    {
+      kind: "p",
+      text: `If you mainly want to check Instagram less often, begin with the daily open limit. If a single visit still runs long, add a session time.`
+    },
+    {
+      kind: "h2",
+      text: "Check the mode if you can still open the app after reaching your limit",
+      id: "check-the-mode-if-you-can-still-open-the-app-after-reaching-your-limit"
+    },
+    {
+      kind: "p",
+      text: `Check your mode before changing the number of opens. <a href="https://www.getuntap.com/" style="text-decoration: underline;"><strong>Untap</strong></a> enforces daily open limits in <strong>Moderate</strong> and <strong>Strict</strong>. In <strong>Soft</strong> mode, the daily open cap and wait time are off. Session time applies in all three modes.`
+    },
+    {
+      kind: "p",
+      text: `That difference can explain why you see a block screen after a timed session but can still reopen the app after reaching the daily count you set. If limiting the number of opens is your goal, check that you’re using Moderate or Strict.`
+    },
+    {
+      kind: "h2",
+      text: "Use your report to decide what to change",
+      id: "use-your-report-to-decide-what-to-change"
+    },
+    {
+      kind: "p",
+      text: `After a week, open Untap’s report and look at the app you’ve been limiting. You can view <a href="https://www.getuntap.com/features/screen-time-control" style="text-decoration: underline;"><strong>screen time for one app</strong></a>, for your controlled apps, or for the whole phone. The report needs usage access, and you can choose a seven-day view to review the past week.`
+    },
+    {
+      kind: "p",
+      text: `If you’re still spending more time than you want in one app, think about which rule to change. Fewer opens gives you fewer chances to go back. A shorter session brings the block screen back sooner during each visit. Adjust the setting that fits how you use the app.`
+    },
+    {
+      kind: "h2",
+      text: "Frequently asked questions",
+      id: "frequently-asked-questions"
+    },
+    {
+      kind: "h3",
+      text: "Can I limit Instagram to four opens per day on Android?",
+      id: "can-i-limit-instagram-to-four-opens-per-day-on-android"
+    },
+    {
+      kind: "p",
+      text: `Yes. Add Instagram to Untap, set its daily limit to four opens, and use Moderate or Strict mode. While the rule is active, Instagram stays closed after the fourth open until the count resets.`
+    },
+    {
+      kind: "h3",
+      text: "Can I choose when my daily app open limit resets?",
+      id: "can-i-choose-when-my-daily-app-open-limit-resets"
+    },
+    {
+      kind: "p",
+      text: `Yes. Untap lets you set the time of day when the daily open count resets. Once it resets, your selected number of opens is available again.`
+    },
+    {
+      kind: "h3",
+      text: "Can I set a daily open limit and a session time for the same app?",
+      id: "can-i-set-a-daily-open-limit-and-a-session-time-for-the-same-app"
+    },
+    {
+      kind: "p",
+      text: `Yes. For example, you can allow four opens per day and give each visit a 10-minute session.`
+    },
+    {
+      kind: "h3",
+      text: "Does the daily app open limit work in Soft mode?",
+      id: "does-the-daily-app-open-limit-work-in-soft-mode"
+    },
+    {
+      kind: "p",
+      text: `Daily open limits are enforced in Moderate and Strict. In Soft mode, session time still applies, so you can cap the length of each visit.`
+    },
+    {
+      kind: "h3",
+      text: "Can I give different apps different open limits?",
+      id: "can-i-give-different-apps-different-open-limits"
+    },
+    {
+      kind: "p",
+      text: `Yes. Set a separate rule for each app if you want different limits. If you want several apps to share a rule, you can put them in a folder in Untap.`
+    }
+  ]
+},
+  {
+  slug: "stop-checking-social-media-in-the-morning",
+  title: "How to Stop Checking Social Media First Thing in the Morning on Android",
+  description: "Use Untap’s Morning Routine on Android to keep selected social apps closed while you plan your day, read, or finish another step you choose.",
+  publishedAt: "2026-12-10", // Change only if your actual publication date is different
+  author: "Untap Team",
+  readMinutes: 4,
+  tags: ["social media", "morning routine", "Android", "app blocker"],
+  body: [
+    {
+      kind: "p",
+      text: `You pick up your phone to check one message, and your thumb goes straight to Instagram. If you’re figuring out how to stop checking social media in the morning, start with the app you reach for first. In <a href="https://www.getuntap.com/" style="text-decoration: underline;"><strong>Untap</strong></a> for Android, you can keep that app closed until you finish a morning step you’ve chosen.`
+    },
+    {
+      kind: "p",
+      text: `That step can be small. Write down three things you want to finish today, spend a minute in a reading app, or listen to an audio file you picked in advance. Untap calls this feature <strong>Morning Routine</strong>.`
+    },
+    {
+      kind: "h2",
+      text: "Pick the app you open before you mean to",
+      id: "pick-the-app-you-open-before-you-mean-to"
+    },
+    {
+      kind: "p",
+      text: `Start with one app. If Instagram is the one you keep opening before breakfast, add Instagram as a controlled app in Untap. You can add more apps if there are several you want the routine to cover.`
+    },
+    {
+      kind: "p",
+      text: `Think about what you actually want to do first. If you use your phone to read or make a list, you can choose a reader or notes app for <strong>Good Apps First</strong>. Untap lets you choose which apps to control when you want to <a href="https://www.getuntap.com/features/social-media-control" style="text-decoration: underline;"><strong>limit social media use</strong></a>.`
+    },
+    {
+      kind: "h2",
+      text: "Give yourself one thing to do before you scroll",
+      id: "give-yourself-one-thing-to-do-before-you-scroll"
+    },
+    {
+      kind: "p",
+      text: `You can choose any combination of Morning Routine steps. Start with something you’d want to do on an ordinary morning. If you need to decide what to tackle today, pick <strong>Plan your day</strong>. If you already know what you want to read, pick <strong>Good Apps First</strong>.`
+    },
+    {
+      kind: "h3",
+      text: "Write down three things you want to finish",
+      id: "write-down-three-things-you-want-to-finish"
+    },
+    {
+      kind: "p",
+      text: `With <strong>Plan your day</strong>, you add at least three things you want to finish. Your controlled apps stay closed until you’ve added those three items.`
+    },
+    {
+      kind: "p",
+      text: `Say you want to finish a draft, reply to a client, and send an invoice. Add those items to your plan. Once they’re on the list, you’ve completed that step. You can work through the items later.`
+    },
+    {
+      kind: "h3",
+      text: "Spend a minute in an app you chose",
+      id: "spend-a-minute-in-an-app-you-chose"
+    },
+    {
+      kind: "p",
+      text: `With <strong>Good Apps First</strong>, you spend time in an app you picked before your controlled apps can open. You might choose your notes app, a language app, or a reader. The default is one minute, and you can change the length.`
+    },
+    {
+      kind: "p",
+      text: `Try picking a reader and keeping the one-minute setting. When you reach for Instagram in the morning, spend that minute in your reader first. If you also selected <strong>Plan your day</strong>, finish that step too.`
+    },
+    {
+      kind: "h2",
+      text: "What happens when you tap Instagram?",
+      id: "what-happens-when-you-tap-instagram"
+    },
+    {
+      kind: "p",
+      text: `Open Instagram the way you normally would. If your morning steps are still waiting, Untap shows its block screen. The Untap home screen shows how many steps you’ve completed, so you can check your progress if you chose more than one.`
+    },
+    {
+      kind: "p",
+      text: `Once you finish the routine, Instagram follows the normal limits and tasks you’ve set for it. For example, if Instagram has an active wait setting, that wait still applies after you finish the routine.`
+    },
+    {
+      kind: "h2",
+      text: "Check which setting fits your morning",
+      id: "check-which-setting-fits-your-morning"
+    },
+    {
+      kind: "p",
+      text: `It’s easy to set up a morning routine when what you want is to keep Instagram closed until a particular hour. <strong>Morning Routine</strong> lets your controlled apps return to their normal rules after you finish your chosen steps. <strong>Hours</strong> lets you schedule when a full block applies.`
+    },
+    {
+      kind: "p",
+      text: `Say you finish adding your three tasks at 7 am and you want Instagram to stay closed until 9 am. Use <strong>Hours</strong> to schedule a full block for the days and times you choose. If your goal is to write your plan before you check Instagram, <strong>Plan your day</strong> gives you that step.`
+    },
+    {
+      kind: "h2",
+      text: "Other steps you can use in your morning routine",
+      id: "other-steps-you-can-use-in-your-morning-routine"
+    },
+    {
+      kind: "p",
+      text: `If you’d rather listen to something than write a list, choose <strong>Listen</strong>. Upload an audio file and play it all the way through to finish the step. It could be a short talk, a lesson, or music you picked yourself.`
+    },
+    {
+      kind: "p",
+      text: `With <strong>Daily affirmation</strong>, you write a line in advance and type it again on the <a href="https://www.getuntap.com/features/screen-time-control" style="text-decoration: underline;"><strong>block screen</strong></a>. Untap also has two photo steps in Pro. <strong>Make morning coffee</strong> asks you to take a photo of your cup, and <strong>Morning sunlight</strong> asks for a photo of outdoor sky or sunlight.`
+    },
+    {
+      kind: "p",
+      text: `You can keep the setup as simple as one app and one step. Try <strong>Plan your day</strong> with Instagram as the controlled app. The next time you reach for Instagram in the morning, you have a three-item list to write first.`
+    },
+    {
+      kind: "h2",
+      text: "Frequently asked questions",
+      id: "frequently-asked-questions"
+    },
+    {
+      kind: "h3",
+      text: "Can I block Instagram first thing in the morning on Android?",
+      id: "can-i-block-instagram-first-thing-in-the-morning-on-android"
+    },
+    {
+      kind: "p",
+      text: `Yes. In Untap for Android, add Instagram as a controlled app and choose a Morning Routine step. Instagram stays closed while your selected steps are incomplete. Once you finish them, its normal settings apply.`
+    },
+    {
+      kind: "h3",
+      text: "Can I skip the morning routine for one day?",
+      id: "can-i-skip-the-morning-routine-for-one-day"
+    },
+    {
+      kind: "p",
+      text: `Yes. Untap gives you the option to skip the routine for today.`
+    },
+    {
+      kind: "h3",
+      text: "Can I use more than one Morning Routine step?",
+      id: "can-i-use-more-than-one-morning-routine-step"
+    },
+    {
+      kind: "p",
+      text: `Yes. You can choose any combination of steps. For example, you can list three things in <strong>Plan your day</strong> and spend time in your reader through <strong>Good Apps First</strong>.`
+    },
+    {
+      kind: "h3",
+      text: "Do I have to finish all three things I write in Plan your day?",
+      id: "do-i-have-to-finish-all-three-things-i-write-in-plan-your-day"
+    },
+    {
+      kind: "p",
+      text: `Adding at least three things completes the <strong>Plan your day</strong> step. If you chose other morning steps, complete those too so your controlled apps can return to their normal rules.`
+    },
+    {
+      kind: "h3",
+      text: "Can I keep social apps closed until a specific time?",
+      id: "can-i-keep-social-apps-closed-until-a-specific-time"
+    },
+    {
+      kind: "p",
+      text: `Yes. Use <strong>Hours</strong> to schedule a full block for the selected app during the days and times you choose.`
+    }
+  ]
+},
   {
   slug: "how-to-block-games-on-iphone-and-android",
   title: "How to Block Games on iPhone and Android Without Deleting Them",
